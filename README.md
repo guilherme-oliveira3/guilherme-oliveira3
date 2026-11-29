@@ -28,10 +28,10 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 </tr>
 <tr>
 <td width="50%" height="240" valign="top">
-<h3><a href="https://c1nc0.vercel.app">C1NC0</a></h3>
-<p>Organiza indícios para quem quer investigar uma afirmação e suas fontes.</p>
-<p>Integrei a interface à API e trabalhei na leitura guiada de autoria, datas e links.</p>
-<p><sub>React · Python</sub></p>
+<h3><a href="./projects/c1nc0.md">C1NC0</a></h3>
+<p>O leitor cola a URL de uma notícia e recebe indícios sobre o texto e trechos para conferir em outras fontes.</p>
+<p>Desenvolvi o classificador Naive Bayes que a equipe escolheu para o painel e integrei a interface à API.</p>
+<p><sub>Python · Naive Bayes · React</sub></p>
 <p><a href="https://c1nc0.vercel.app">Demo</a></p>
 </td>
 <td width="50%" height="240" valign="top">

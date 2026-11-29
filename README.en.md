@@ -28,10 +28,10 @@ I like building software and finding things I can automate. I study Software Eng
 </tr>
 <tr>
 <td width="50%" height="240" valign="top">
-<h3><a href="https://c1nc0.vercel.app">C1NC0</a></h3>
-<p>Helps readers examine the evidence behind a claim and trace its sources.</p>
-<p>I connected the UI to the API and worked on the guided review of authors, dates and links.</p>
-<p><sub>React · Python</sub></p>
+<h3><a href="./projects/c1nc0.en.md">C1NC0</a></h3>
+<p>Readers paste a news article’s URL to see patterns in the text and passages they can check against other sources.</p>
+<p>I developed the Naive Bayes classifier the team chose for the panel and connected the interface to the API.</p>
+<p><sub>Python · Naive Bayes · React</sub></p>
 <p><a href="https://c1nc0.vercel.app">Demo</a></p>
 </td>
 <td width="50%" height="240" valign="top">
