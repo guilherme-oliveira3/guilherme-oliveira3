@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/signature-compact.svg">
-  <img src="./assets/signature.svg" width="100%" alt="Guilherme Oliveira — Software Engineering. Development, AI and Automation.">
+  <source media="(max-width: 600px)" srcset="./assets/monogram-centered-compact.svg">
+  <img src="./assets/monogram-centered.svg" width="100%" alt="Guilherme Oliveira — Software Engineering. Development, AI and Automation.">
 </picture>
 
 <p align="right"><sub><b>English</b> · <a href="./README.md" lang="pt-BR">Português (Brasil)</a></sub></p>
