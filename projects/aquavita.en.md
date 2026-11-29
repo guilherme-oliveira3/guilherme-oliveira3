@@ -14,6 +14,6 @@ For an unhealthy classification, a heatmap highlights the regions that influence
 
 ## My contribution
 
-I built both reference collections and developed the cultivation agent’s search. It compares embeddings using cosine similarity to retrieve passages about growing practices or leaf changes, depending on the query.
+I developed the cultivation agent and built its two knowledge bases. One covers strawberry growing practices. The other covers diseases and leaf symptoms. To retrieve relevant passages from each collection, I implemented a search that compares embeddings using cosine similarity.
 
 [Back to projects](../README.en.md#selected-projects)

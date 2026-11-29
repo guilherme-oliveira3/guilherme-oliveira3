@@ -14,6 +14,6 @@ Quando a classificação indica uma alteração, um mapa de calor destaca as reg
 
 ## Minha contribuição
 
-Construí as duas bases de conhecimento e desenvolvi a busca do agente de cultivo. Ela compara embeddings por similaridade cosseno para encontrar trechos sobre manejo ou alterações nas folhas, conforme a consulta.
+Desenvolvi o agente de cultivo e construí suas duas bases de conhecimento. Uma reúne referências sobre manejo do morango. A outra cobre doenças e alterações nas folhas. Para recuperar os trechos relevantes de cada base, implementei uma busca que compara embeddings por similaridade cosseno.
 
 [Voltar aos projetos](../README.md#projetos-em-destaque)
