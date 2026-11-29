@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 360" role="img" aria-labelledby="title">
-  <title id="title">Guilherme Oliveira — Software Engineering. Backend Development, Automation &amp; Artificial Intelligence.</title>
+  <title id="title">Guilherme Oliveira — Software Engineering. Development, AI and Automation.</title>
   <rect width="1160" height="360" fill="#141615"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <path d="M48 39h22" stroke="#ec996f" stroke-width="4"/>
@@ -9,7 +9,7 @@
       <text x="45" y="254" fill="none" stroke="#e3ded5" stroke-width="1.8">Oliveira</text>
     </g>
     <path d="M48 296H1112" stroke="#4b4c49"/>
-    <text x="48" y="332" font-size="22" fill="#e4ded5">Backend Development <tspan fill="#ec996f">/</tspan> Automation &amp; Artificial Intelligence</text>
+    <text x="48" y="330" font-size="22" fill="#e4ded5">Development <tspan fill="#ec996f">·</tspan> AI <tspan fill="#ec996f">·</tspan> Automation</text>
   </g>
   <g transform="translate(820 60) scale(1.1)">
     <polyline points="194,55 158,19 71,19 18,72 18,160 71,213 158,213 204,167 204,109 118,109" fill="none" stroke="#faf0e5" stroke-width="3.5"/>

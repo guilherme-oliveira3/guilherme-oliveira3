@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/signature-compact.svg">
-  <img src="./assets/signature.svg" width="100%" alt="Guilherme Oliveira — Engenharia de Software. Backend, automação e inteligência artificial.">
+  <source media="(max-width: 600px)" srcset="./assets/signature-compact-pt.svg">
+  <img src="./assets/signature-pt.svg" width="100%" alt="Guilherme Oliveira — Engenharia de Software. Desenvolvimento, IA e automação.">
 </picture>
 
 <p align="right"><sub><a href="./README.md" lang="en">English</a> · <b>Português (Brasil)</b></sub></p>
 
-Estudo Engenharia de Software na **PUC-Campinas** e faço residência em IA no **Instituto Eldorado**. Como freelancer, desenvolvo sistemas backend e coloco automações em produção. Me interesso por arquitetura de software e pelas decisões que transformam uma ideia técnica em negócio.
+Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo Engenharia de Software na **PUC-Campinas**, trabalho com IA na residência do **Instituto Eldorado** e também atuo como desenvolvedor freelancer.
 
 ## Projetos em destaque
 

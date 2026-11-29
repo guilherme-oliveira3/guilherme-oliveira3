@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/signature-compact.svg">
-  <img src="./assets/signature.svg" width="100%" alt="Guilherme Oliveira — Software Engineering. Backend Development, Automation &amp; Artificial Intelligence.">
+  <img src="./assets/signature.svg" width="100%" alt="Guilherme Oliveira — Software Engineering. Development, AI and Automation.">
 </picture>
 
 <p align="right"><sub><b>English</b> · <a href="./README.pt-BR.md" lang="pt-BR">Português (Brasil)</a></sub></p>
 
-I study Software Engineering at **PUC-Campinas** and work as an AI resident at **Instituto Eldorado**. As a freelance developer, I build backend systems and put automations into production. I’m interested in software architecture and the decisions that turn a technical idea into a business.
+I like building software and finding things I can automate. I study Software Engineering at **PUC-Campinas**, work on AI projects during my residency at **Instituto Eldorado**, and develop software for freelance clients.
 
 ## Selected projects
 
