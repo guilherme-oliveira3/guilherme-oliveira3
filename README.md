@@ -35,11 +35,12 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.md">Notas do projeto</a></p>
 </td>
 <td width="50%" height="240" valign="top">
-<h3><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Ladpy</a></h3>
-<p>Simula uma eleição no terminal, do cadastro dos eleitores até a apuração.</p>
-<p>Trabalhei na abertura e no fechamento da urna, na auditoria e no boletim.</p>
-<p><sub>Python · MySQL</sub></p>
-<p><a href="./projects/ladpy.md">Notas do projeto</a></p>
+<h3><a href="https://github.com/yguioliveira/MindfulDays">MindfulDays</a></h3>
+<p>App Android de mindfulness com uma reflexão diária, meditação de dez minutos e lembretes. Funciona offline.</p>
+<p>Compilei e testei o app no emulador a partir do workshop de Angélica Oliveira no DevFest Campinas 2026, com auxílio de agentes de programação.</p>
+<p><a href="https://github.com/yguioliveira/MindfulDays/tree/main/docs/screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mobile/mindfuldays-dark.png"><img src="./assets/mobile/mindfuldays-light.png" width="218" alt="Telas do MindfulDays: atitude do dia, temporizador de meditação e preferências de lembretes."></picture></a></p>
+<p><sub>Kotlin · Jetpack Compose · Material 3 · MVVM</sub></p>
+<p><a href="https://github.com/yguioliveira/MindfulDays/releases/download/v1.0.0-demo/MindfulDays-demo.apk">Baixar APK</a> · <a href="./projects/mindfuldays.md">Notas do projeto</a></p>
 </td>
 </tr>
 </table>
@@ -60,9 +61,10 @@ Desenvolvi um sistema de monitoramento para o centro de operações de rede de u
 
 | Área | Tecnologias |
 | --- | --- |
-| Linguagens | Python · TypeScript · JavaScript · SQL |
+| Linguagens | Python · TypeScript · JavaScript · SQL · <img src="./assets/mobile/kotlin.svg" width="16" height="16" alt=""> Kotlin |
 | Backend | Node.js · Express · REST |
 | Frontend | React · Next.js · HTML · CSS |
+| Mobile | <img src="./assets/mobile/android.svg" width="16" height="16" alt=""> Android · <img src="./assets/mobile/compose.svg" width="16" height="16" alt=""> Jetpack Compose |
 | IA e machine learning | Gemini · RAG · embeddings |
 | Bancos de dados | MySQL · Oracle · SQLite |
 | Automação e integrações | n8n · Telegram |
