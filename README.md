@@ -20,9 +20,9 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="./projects/aquavita.md">AquaVita</a></h3>
-<p>Ajuda quem cultiva morangos a consultar orientações de manejo e dados do tempo.</p>
-<p>Desenvolvi a busca do agente de cultivo em duas bases de referência.</p>
-<p><sub>Python · RAG · embeddings</sub></p>
+<p>Aplicação web com dois agentes para quem planta morangos. Um responde a dúvidas de cultivo com apoio do clima local. O outro analisa fotos das folhas.</p>
+<p>Construí as bases de manejo e doenças e a busca que o agente de cultivo usa para fundamentar as respostas.</p>
+<p><sub>Python · RAG · Gemini</sub></p>
 <p><a href="./projects/aquavita.md">Notas do projeto</a></p>
 </td>
 </tr>

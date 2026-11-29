@@ -1,9 +1,19 @@
 # AquaVita
 
-A team project for the second AI residency challenge. The cultivation agent combines weather information with references on growing strawberries. Another part of the team works on visual screening.
+AquaVita is a web app our team is developing for the second AI residency challenge. Growers enter their location, whether they already grow strawberries and, if so, how they grow them — in a field, in pots or in a greenhouse, for example. These details are kept only for the session.
+
+## When a grower asks a question
+
+The cultivation agent retrieves relevant passages from the growing guides and queries a weather API. If someone asks when to start growing strawberries in pots, for example, it pairs planting guidance with the forecast for their location.
+
+## When a grower uploads a photo
+
+The image analysis agent uses a neural network to classify a leaf as healthy, unhealthy or uncertain. Gemini reviews uncertain results. If the second assessment is still uncertain, the app asks for another photo. A healthy classification returns a short confirmation.
+
+For an unhealthy classification, a heatmap highlights the regions that influenced the network. The system describes those regions in words and passes the description to the cultivation agent. This time, the agent searches the disease references and considers the retrieved passages alongside recent local weather. Its reply suggests possible causes and explains the evidence for each. For example, several days of intense sun could help explain marks consistent with leaf scorch.
 
 ## My contribution
 
-I built two reference collections for the agent. One covers general cultivation practices. The other focuses on changes in strawberry leaves. The search compares embeddings using cosine similarity to retrieve passages relevant to a grower’s question.
+I built both reference collections and developed the cultivation agent’s search. It compares embeddings using cosine similarity to retrieve passages about growing practices or leaf changes, depending on the query.
 
 [Back to projects](../README.en.md#selected-projects)

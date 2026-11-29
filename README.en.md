@@ -20,9 +20,9 @@ I like building software and finding things I can automate. I study Software Eng
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="./projects/aquavita.en.md">AquaVita</a></h3>
-<p>Helps strawberry growers consult cultivation guides alongside local weather data.</p>
-<p>I built the cultivation agent’s search across two reference collections.</p>
-<p><sub>Python · RAG · embeddings</sub></p>
+<p>A web app with two agents for strawberry growers. One answers growing questions using local weather data. The other screens photos of leaves.</p>
+<p>I built the growing and disease reference collections and the search the cultivation agent uses to ground its answers.</p>
+<p><sub>Python · RAG · Gemini</sub></p>
 <p><a href="./projects/aquavita.en.md">Project notes</a></p>
 </td>
 </tr>
