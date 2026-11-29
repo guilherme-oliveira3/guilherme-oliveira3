@@ -11,30 +11,35 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
-<p>Assistente financeiro para MEIs. Uma foto, um áudio ou uma mensagem vira um lançamento que o usuário confere antes de salvar.</p>
-<p>Implementei a ingestão multimodal e o chat que consulta os lançamentos e cita fontes públicas.</p>
+<p>Transforma fotos, áudios e textos em lançamentos que o MEI revisa antes de salvar.</p>
+<p>Implementei a ingestão com Gemini e o chat que cita fontes públicas.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="https://github.com/ArthurSenna25/conta-comigo/pull/10">PR de ingestão</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>AquaVita</h3>
-<p>Assistente para o cultivo de morangos. Desenvolvi a busca do Agente de Cultivo, que combina dados meteorológicos com referências sobre manejo e alterações nas folhas.</p>
+<td width="50%" height="240" valign="top">
+<h3><a href="./projects/aquavita.md">AquaVita</a></h3>
+<p>Ajuda quem cultiva morangos a consultar orientações de manejo e dados do tempo.</p>
+<p>Desenvolvi a busca do agente de cultivo em duas bases de referência.</p>
 <p><sub>Python · RAG · embeddings</sub></p>
+<p><a href="./projects/aquavita.md">Notas do projeto</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://c1nc0.vercel.app">C1NC0</a></h3>
-<p>Painel de leitura para investigar os indícios por trás de uma afirmação. Trabalhei na leitura guiada de autoria, datas e links citados e integrei a interface à API.</p>
+<p>Organiza indícios para quem quer investigar uma afirmação e suas fontes.</p>
+<p>Integrei a interface à API e trabalhei na leitura guiada de autoria, datas e links.</p>
 <p><sub>React · Python</sub></p>
-<p><a href="https://c1nc0.vercel.app">Demonstração</a></p>
+<p><a href="https://c1nc0.vercel.app">Demo</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Ladpy</a></h3>
-<p>Simulador de votação no terminal, do cadastro à apuração. Trabalhei na abertura e no fechamento da urna, nos registros de auditoria e no boletim de urna.</p>
+<p>Simula uma eleição no terminal, do cadastro dos eleitores até a apuração.</p>
+<p>Trabalhei na abertura e no fechamento da urna, na auditoria e no boletim.</p>
 <p><sub>Python · MySQL</sub></p>
+<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Código</a> · <a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao#executar-localmente">Como executar</a></p>
 </td>
 </tr>
 </table>

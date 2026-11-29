@@ -11,30 +11,35 @@ I like building software and finding things I can automate. I study Software Eng
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
-<p>A finance assistant for Brazil’s individual microentrepreneurs. A photo, voice note or message becomes a draft entry for the user to confirm.</p>
-<p>I built multimodal ingestion and the chat that answers questions using financial records and public sources.</p>
+<p>Turns photos, voice notes and texts into draft entries for Brazilian microentrepreneurs.</p>
+<p>I built Gemini ingestion and the chat that cites public sources.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="https://github.com/ArthurSenna25/conta-comigo/pull/10">Ingestion PR</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>AquaVita</h3>
-<p>A cultivation assistant for strawberry growers. I built the retrieval layer for the cultivation agent, pairing weather data with references on growing conditions and leaf changes.</p>
+<td width="50%" height="240" valign="top">
+<h3><a href="./projects/aquavita.en.md">AquaVita</a></h3>
+<p>Helps strawberry growers consult cultivation guides alongside local weather data.</p>
+<p>I built the cultivation agent’s search across two reference collections.</p>
 <p><sub>Python · RAG · embeddings</sub></p>
+<p><a href="./projects/aquavita.en.md">Project notes</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://c1nc0.vercel.app">C1NC0</a></h3>
-<p>A reading tool for examining the evidence behind a claim. I worked on the guided review of authorship, dates and cited links, and connected the interface to the API.</p>
+<p>Helps readers examine the evidence behind a claim and trace its sources.</p>
+<p>I connected the UI to the API and worked on the guided review of authors, dates and links.</p>
 <p><sub>React · Python</sub></p>
-<p><a href="https://c1nc0.vercel.app">Live demo</a></p>
+<p><a href="https://c1nc0.vercel.app">Demo</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Ladpy</a></h3>
-<p>A terminal application that simulates an election from registration to the final tally. I worked on opening and closing the polls, the audit log and the results report.</p>
+<p>Simulates an election in the terminal, from voter registration to the final tally.</p>
+<p>I worked on opening and closing the polls, the audit log and the results report.</p>
 <p><sub>Python · MySQL</sub></p>
+<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Code</a> · <a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao#executar-localmente">Run locally</a></p>
 </td>
 </tr>
 </table>

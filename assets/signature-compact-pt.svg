@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="title">
   <title id="title">Guilherme Oliveira — Engenharia de Software. Desenvolvimento, IA e automação.</title>
-  <rect width="600" height="340" fill="#141615"/>
+  <rect width="600" height="340" fill="#080e18"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <path d="M28 37h22" stroke="#ec996f" stroke-width="4"/>
-    <text x="61" y="42" fill="#e3ded5" font-family="monospace" font-size="16" letter-spacing="2">ENGENHARIA DE SOFTWARE</text>
+    <path d="M28 37h22" stroke="#599eff" stroke-width="4"/>
+    <text x="61" y="42" fill="#cad9ef" font-family="monospace" font-size="16" letter-spacing="2">ENGENHARIA DE SOFTWARE</text>
     <g font-size="75" font-weight="700" letter-spacing="-5">
-      <text x="25" y="135" fill="#f6f2e9">Guilherme</text>
-      <text x="25" y="200" fill="none" stroke="#e3ded5" stroke-width="1.8">Oliveira</text>
+      <text x="25" y="135" fill="#f0f6ff">Guilherme</text>
+      <text x="25" y="200" fill="none" stroke="#cad9ef" stroke-width="1.8">Oliveira</text>
     </g>
-    <path d="M28 266H572" stroke="#4b4c49"/>
-    <text x="28" y="310" font-size="26" fill="#e4ded5">Desenvolvimento <tspan fill="#ec996f">·</tspan> IA <tspan fill="#ec996f">·</tspan> Automação</text>
+    <path d="M28 266H572" stroke="#2c405a"/>
+    <text x="28" y="310" font-size="26" fill="#c7d8ec">Desenvolvimento <tspan fill="#599eff">·</tspan> IA <tspan fill="#599eff">·</tspan> Automação</text>
   </g>
   <g transform="translate(411 79) scale(.74)">
-    <polyline points="194,55 158,19 71,19 18,72 18,160 71,213 158,213 204,167 204,109 118,109" fill="none" stroke="#faf0e5" stroke-width="3.5"/>
-    <polyline points="185,58 153.5,28 75.5,28 27,76.5 27,155.5 75.5,204 153.5,204 195,162.5 195,118 118,118" fill="none" stroke="#b9b5ae" stroke-width="3.5"/>
-    <polyline points="176,61 149,37 80,37 36,81 36,151 80,195 149,195 186,158 186,127 118,127" fill="none" stroke="#928f88" stroke-width="3.5"/>
-    <polyline points="167,64 144.5,46 84.5,46 45,85.5 45,146.5 84.5,186 144.5,186 177,153.5 177,136 118,136" fill="none" stroke="#706f6a" stroke-width="3.5"/>
-    <polyline points="158,67 140,55 89,55 54,90 54,142 89,177 140,177 168,149 168,145 118,145" fill="none" stroke="#575953" stroke-width="3.5"/>
-    <polyline points="149,70 135.5,64 93.5,64 63,94.5 63,137.5 93.5,168 135.5,168 159,144.5 159,154 118,154" fill="none" stroke="#eb956b" stroke-width="3.5"/>
+    <polyline points="194,55 158,19 71,19 18,72 18,160 71,213 158,213 204,167 204,109 118,109" fill="none" stroke="#cde5ff" stroke-width="3.5"/>
+    <polyline points="185,58 153.5,28 75.5,28 27,76.5 27,155.5 75.5,204 153.5,204 195,162.5 195,118 118,118" fill="none" stroke="#9bc7ff" stroke-width="3.5"/>
+    <polyline points="176,61 149,37 80,37 36,81 36,151 80,195 149,195 186,158 186,127 118,127" fill="none" stroke="#739fd7" stroke-width="3.5"/>
+    <polyline points="167,64 144.5,46 84.5,46 45,85.5 45,146.5 84.5,186 144.5,186 177,153.5 177,136 118,136" fill="none" stroke="#5279ab" stroke-width="3.5"/>
+    <polyline points="158,67 140,55 89,55 54,90 54,142 89,177 140,177 168,149 168,145 118,145" fill="none" stroke="#395a83" stroke-width="3.5"/>
+    <polyline points="149,70 135.5,64 93.5,64 63,94.5 63,137.5 93.5,168 135.5,168 159,144.5 159,154 118,154" fill="none" stroke="#599eff" stroke-width="3.5"/>
   </g>
 </svg>
