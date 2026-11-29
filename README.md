@@ -49,12 +49,12 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 **Instituto Eldorado × PUC-Campinas** · Residente Tecnológico em Inteligência Artificial  
 Agosto de 2026 – presente
 
-Uso machine learning e análise de dados em projetos aplicados. Em um assistente de cultivo, desenvolvi a busca de referências técnicas para responder às dúvidas de quem planta.
+A residência combina formação presencial em inteligência artificial, machine learning e análise de dados com desafios práticos. Em equipe, preparamos dados, testamos modelos e avaliamos quais abordagens fazem sentido para cada problema.
 
 **Freelance** · Desenvolvedor de software  
 Junho de 2026 – presente
 
-Desenvolvi um sistema de monitoramento para o centro de operações de rede de uma empresa de tecnologia e cibersegurança. O sistema reúne alertas de e-mail e Telegram com n8n e alimenta um painel em produção com Node.js e SQL.
+Desenvolvi um sistema de monitoramento para o centro de operações de rede de uma empresa de tecnologia e cibersegurança. O sistema reúne alertas de e-mail e Telegram com n8n e alimenta um painel em produção com Node.js e SQLite.
 
 ## Tecnologias e ferramentas
 
@@ -64,7 +64,7 @@ Desenvolvi um sistema de monitoramento para o centro de operações de rede de u
 | Backend | Node.js · Express · REST |
 | Frontend | React · Next.js · HTML · CSS |
 | IA e machine learning | Gemini · RAG · embeddings |
-| Bancos de dados | MySQL · Oracle |
+| Bancos de dados | MySQL · Oracle · SQLite |
 | Automação e integrações | n8n · Telegram |
 | Testes | Vitest |
 | Infraestrutura e CI | GitHub Actions · Vercel |

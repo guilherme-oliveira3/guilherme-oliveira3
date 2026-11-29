@@ -49,12 +49,12 @@ I like building software and finding things I can automate. I study Software Eng
 **Instituto Eldorado × PUC-Campinas** · AI Technology Resident  
 August 2026 – present
 
-I use machine learning and data analysis in applied projects. For a cultivation assistant, I built a way to retrieve technical references that are relevant to a grower’s question.
+The residency combines in-person training in artificial intelligence, machine learning and data analysis with practical challenges. Working in teams, we prepare datasets, test models and assess which approaches suit each problem.
 
 **Freelance** · Software Developer  
 June 2026 – present
 
-I built a monitoring system for a technology and cybersecurity company’s network operations center. It brings email and Telegram alerts into one place with n8n and feeds a production dashboard built with Node.js and SQL.
+I built a monitoring system for a technology and cybersecurity company’s network operations center. It brings email and Telegram alerts into one place with n8n and feeds a production dashboard built with Node.js and SQLite.
 
 ## Technologies & tools
 
@@ -64,7 +64,7 @@ I built a monitoring system for a technology and cybersecurity company’s netwo
 | Backend | Node.js · Express · REST |
 | Frontend | React · Next.js · HTML · CSS |
 | AI & machine learning | Gemini · RAG · embeddings |
-| Databases | MySQL · Oracle |
+| Databases | MySQL · Oracle · SQLite |
 | Automation & integrations | n8n · Telegram |
 | Testing | Vitest |
 | Infrastructure & CI | GitHub Actions · Vercel |
