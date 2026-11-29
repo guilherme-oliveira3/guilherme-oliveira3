@@ -61,10 +61,10 @@ Desenvolvi um sistema de monitoramento para o centro de operações de rede de u
 
 | Área | Tecnologias |
 | --- | --- |
-| Linguagens | Python · TypeScript · JavaScript · SQL · <img src="./assets/mobile/kotlin.svg" width="16" height="16" alt=""> Kotlin |
+| Linguagens | Python · TypeScript · JavaScript · SQL · Kotlin |
 | Backend | Node.js · Express · REST |
 | Frontend | React · Next.js · HTML · CSS |
-| Mobile | <img src="./assets/mobile/android.svg" width="16" height="16" alt=""> Android · <img src="./assets/mobile/compose.svg" width="16" height="16" alt=""> Jetpack Compose |
+| Mobile | Android · Jetpack Compose |
 | IA e machine learning | Gemini · RAG · embeddings |
 | Bancos de dados | MySQL · Oracle · SQLite |
 | Automação e integrações | n8n · Telegram |
