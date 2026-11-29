@@ -13,10 +13,10 @@ I like building software and finding things I can automate. I study Software Eng
 <tr>
 <td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
-<p>Turns photos, voice notes and texts into draft entries for Brazilian microentrepreneurs.</p>
-<p>I built Gemini ingestion and the chat that cites public sources.</p>
+<p>A finance assistant for Brazilian microentrepreneurs to record income and expenses, track their annual revenue limit and ask questions about their obligations.</p>
+<p>I used Gemini to turn photos, voice notes and texts into draft entries and built the chat that draws on financial records and public sources.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
-<p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="https://github.com/ArthurSenna25/conta-comigo/pull/10">Ingestion PR</a></p>
+<p><a href="https://github.com/ArthurSenna25/conta-comigo">Repository</a> · <a href="https://conta-comigo-tau.vercel.app">Demo</a></p>
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="./projects/aquavita.en.md">AquaVita</a></h3>
@@ -39,7 +39,7 @@ I like building software and finding things I can automate. I study Software Eng
 <p>Simulates an election in the terminal, from voter registration to the final tally.</p>
 <p>I worked on opening and closing the polls, the audit log and the results report.</p>
 <p><sub>Python · MySQL</sub></p>
-<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Code</a> · <a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao#executar-localmente">Run locally</a></p>
+<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Repository</a></p>
 </td>
 </tr>
 </table>

@@ -13,10 +13,10 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <tr>
 <td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
-<p>Transforma fotos, áudios e textos em lançamentos que o MEI revisa antes de salvar.</p>
-<p>Implementei a ingestão com Gemini e o chat que cita fontes públicas.</p>
+<p>Assistente financeiro para MEIs registrarem receitas e despesas, acompanharem o limite anual de faturamento e tirarem dúvidas sobre suas obrigações.</p>
+<p>Implementei a leitura de fotos, áudios e textos com Gemini e o chat que responde com base nos lançamentos e em fontes públicas.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
-<p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="https://github.com/ArthurSenna25/conta-comigo/pull/10">PR de ingestão</a></p>
+<p><a href="https://github.com/ArthurSenna25/conta-comigo">Repositório</a> · <a href="https://conta-comigo-tau.vercel.app">Demo</a></p>
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="./projects/aquavita.md">AquaVita</a></h3>
@@ -39,7 +39,7 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <p>Simula uma eleição no terminal, do cadastro dos eleitores até a apuração.</p>
 <p>Trabalhei na abertura e no fechamento da urna, na auditoria e no boletim.</p>
 <p><sub>Python · MySQL</sub></p>
-<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Código</a> · <a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao#executar-localmente">Como executar</a></p>
+<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Repositório</a></p>
 </td>
 </tr>
 </table>
