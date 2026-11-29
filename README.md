@@ -16,10 +16,10 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <p>Assistente financeiro para MEIs registrarem receitas e despesas, acompanharem o limite anual de faturamento e tirarem dúvidas sobre suas obrigações.</p>
 <p>Implementei a leitura de fotos, áudios e textos com Gemini e o chat que responde com base nos lançamentos e em fontes públicas.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
-<p><a href="https://github.com/ArthurSenna25/conta-comigo">Repositório</a> · <a href="https://conta-comigo-tau.vercel.app">Demo</a></p>
+<p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.md">Notas do projeto</a></p>
 </td>
 <td width="50%" height="240" valign="top">
-<h3><a href="./projects/aquavita.md">AquaVita</a></h3>
+<h3>AquaVita</h3>
 <p>Aplicação web com dois agentes para quem planta morangos. Um responde a dúvidas de cultivo com apoio do clima local. O outro analisa fotos das folhas.</p>
 <p>Desenvolvi o agente de cultivo e construí as duas bases que ele consulta, uma sobre manejo do morango e outra sobre doenças e alterações nas folhas.</p>
 <p><sub>Python · RAG · Gemini</sub></p>
@@ -28,18 +28,18 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 </tr>
 <tr>
 <td width="50%" height="240" valign="top">
-<h3><a href="./projects/c1nc0.md">C1NC0</a></h3>
+<h3>C1NC0</h3>
 <p>O leitor cola a URL de uma notícia e recebe indícios sobre o texto e trechos para conferir em outras fontes.</p>
 <p>Desenvolvi o classificador Naive Bayes que a equipe escolheu para o painel e integrei a interface à API.</p>
 <p><sub>Python · Naive Bayes · React</sub></p>
-<p><a href="https://c1nc0.vercel.app">Demo</a></p>
+<p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.md">Notas do projeto</a></p>
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Ladpy</a></h3>
 <p>Simula uma eleição no terminal, do cadastro dos eleitores até a apuração.</p>
 <p>Trabalhei na abertura e no fechamento da urna, na auditoria e no boletim.</p>
 <p><sub>Python · MySQL</sub></p>
-<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Repositório</a></p>
+<p><a href="./projects/ladpy.md">Notas do projeto</a></p>
 </td>
 </tr>
 </table>

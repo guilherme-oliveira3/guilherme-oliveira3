@@ -16,10 +16,10 @@ I like building software and finding things I can automate. I study Software Eng
 <p>A finance assistant for Brazilian microentrepreneurs to record income and expenses, track their annual revenue limit and ask questions about their obligations.</p>
 <p>I used Gemini to turn photos, voice notes and texts into draft entries and built the chat that draws on financial records and public sources.</p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
-<p><a href="https://github.com/ArthurSenna25/conta-comigo">Repository</a> · <a href="https://conta-comigo-tau.vercel.app">Demo</a></p>
+<p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.en.md">Project notes</a></p>
 </td>
 <td width="50%" height="240" valign="top">
-<h3><a href="./projects/aquavita.en.md">AquaVita</a></h3>
+<h3>AquaVita</h3>
 <p>A web app with two agents for strawberry growers. One answers growing questions using local weather data. The other screens photos of leaves.</p>
 <p>I developed the cultivation agent and built its two knowledge bases, one on growing strawberries and the other on diseases and leaf symptoms.</p>
 <p><sub>Python · RAG · Gemini</sub></p>
@@ -28,18 +28,18 @@ I like building software and finding things I can automate. I study Software Eng
 </tr>
 <tr>
 <td width="50%" height="240" valign="top">
-<h3><a href="./projects/c1nc0.en.md">C1NC0</a></h3>
+<h3>C1NC0</h3>
 <p>Readers paste a news article’s URL to see patterns in the text and passages they can check against other sources.</p>
 <p>I developed the Naive Bayes classifier the team chose for the panel and connected the interface to the API.</p>
 <p><sub>Python · Naive Bayes · React</sub></p>
-<p><a href="https://c1nc0.vercel.app">Demo</a></p>
+<p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.en.md">Project notes</a></p>
 </td>
 <td width="50%" height="240" valign="top">
 <h3><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Ladpy</a></h3>
 <p>Simulates an election in the terminal, from voter registration to the final tally.</p>
 <p>I worked on opening and closing the polls, the audit log and the results report.</p>
 <p><sub>Python · MySQL</sub></p>
-<p><a href="https://github.com/yguioliveira/Ladpy-Sistema-Votacao">Repository</a></p>
+<p><a href="./projects/ladpy.en.md">Project notes</a></p>
 </td>
 </tr>
 </table>
